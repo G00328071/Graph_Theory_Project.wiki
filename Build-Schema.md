@@ -10,6 +10,7 @@ Now I had link the entities through relationships.
 
 ### Relationships
 * (Student) -[belongs_to]- (Group)
+![](https://github.com/G00328071/Graph_Theory_Project/blob/master/projectImages/student_group.png)
 * (Group) -[enrolled_in]-(Course)
 * (Course) -[contains]- (Module)
 * (Group) -[attends]- (Module)
