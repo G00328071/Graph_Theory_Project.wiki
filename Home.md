@@ -1,13 +1,13 @@
-### Project 2017
-## Graph Theory
-## Due: 23/04/2017
+# Project 2017
+### Graph Theory
+### Due: 23/04/2017
 The following document contains the instructions for Project 2017 for Graph
 Theory. The project will be worth 50% of your mark for this module. You
 are required to prototype a Neo4j database for use in a timetabling system
 for GMIT. The database should store information about student groups,
 classrooms, lecturers, and work hours – just like the current timetabling
 system in use at GMIT.
-Minimum Viable Project
+### Minimum Viable Project
 The minimum standard for this project is a GitHub repository containing a
 write-up detailing the design of the database and how it should be used, and
 an example Neo4j database with this design. The document should clearly
@@ -19,14 +19,14 @@ specify and give examples of Cypher queries for adding, changing, retreiving
 and deleting data. Your example database should contain data from GMIT.
 A better project will be organised, with extensive comments and explanations. The architecture of the system will be well conceived, and example
 queries for optimsing timetables will be provided.
-Submissions
+### Submissions
 GitHub must be used to manage the development of the software. Your
 GitHub repository will form the main submission of the project. You must
 submit the URL of your GitHub repository for this project using the link on
 the course Moodle page before the deadline. You can do this at any time, as
 the last commit before the deadline will be used as your submission for this
 project.
-Page 1 of 3Graph Theory Project 2017
+
 Any submission that does not have a full and incremental git history
 with informative commit messages over the course of the project work will
 be accorded a proportionate mark. It is expected that your repository will
@@ -37,14 +37,14 @@ it is encouraged that students will engage in peer learning, all software that
 is contained in your submission must have been written by you yourself. You
 can show this by having a long incremental commit history and by being able
 to explain your code.
-Marking scheme
+### Marking scheme
 The following marking scheme will be used to mark the project. Students
 should note, however, that in certain circumstances the examiner’s overall
 impression of the project may influence marks in each individual component.
 40% Programming Well-written code; logical file structure.
 40% Explanation Extensive comments; excellent README.
 20% Management Incremental work; informative commit messages.
-Advice for students
+### Advice for students
 • Your git log history should be extensive. A reasonable unit of work
 for a single commit is a small function, or a handful of comments, or a
 small change that fixes a bug. If you are well organised you will find
@@ -59,7 +59,7 @@ this in mind when you are writing your README. If you had trouble
 understanding something in the first place, you will likely have trouble
 explaining it a couple of weeks later. Write a short explanation of it in
 your README, so that you can jog your memory later.
-Page 2 of 3Graph Theory Project 2017
+
 • Everyone is susceptible to procrastination and disorganisation. You
 are expected to be aware of this and take reasonable measures to avoid
 them. The best way to do this is to draw up an initial straight-forward
@@ -82,4 +82,4 @@ yourself, to the examiners, and to prospective future employers, that
 you can take a reasonably straight-forward problem and solve it within
 a few weeks.
 References
-Page 3 of 3
+
