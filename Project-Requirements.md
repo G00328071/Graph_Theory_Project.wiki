@@ -1,4 +1,4 @@
-* * # Project 2017
+ # Project 2017
 ### Graph Theory
 ### Due: 23/04/2017
 The following document contains the instructions for Project 2017 for Graph
