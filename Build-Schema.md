@@ -1,5 +1,5 @@
 In order to transfer the data contained in the timetable to the graph database , I first had to identify the entities within the timetable. Listed below is the list of Entity Sets which I identified.
-### Entity Sets
+## Entity Sets
 * Students{group_id, last_name, first_name, id} 
 * Group{group_id}
 * Course{course_id}
@@ -8,11 +8,11 @@ In order to transfer the data contained in the timetable to the graph database ,
 
 Now I had link the entities through relationships.
 
-### Relationships
-* (Student) -[belongs_to]- (Group)
+## Relationships
+* ### (Student) -[belongs_to]- (Group)
 ![](https://github.com/G00328071/Graph_Theory_Project/blob/master/projectImages/student_group.png)
 
-* (Group) -[enrolled_in]-(Course)
+* ### (Group) -[enrolled_in]-(Course)
 ![](https://github.com/G00328071/Graph_Theory_Project/blob/master/projectImages/relation2.png)
 
 * (Course) -[contains]- (Module)
