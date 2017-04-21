@@ -32,7 +32,7 @@ The following image shows the lecture details contained in the relationship
 
 ##  *******************************************************************
 
-# Now lets run a query to see what schedule John Murphy has for a Monday.
+# Now lets run a query to see what schedule John Murphy has for a Monday(alternative view).
 
 Query:
 
