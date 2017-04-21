@@ -3,6 +3,8 @@
 
 Sample cypher Code that creates and returns the student node Peter Griffien
 The students, First & Last names: Peter Griffien , Id=> G0010012, belongs to group C.
+
+![](https://github.com/G00328071/Graph_Theory_Project/blob/master/projectImages/sampleCode1.png)
   
 
 
