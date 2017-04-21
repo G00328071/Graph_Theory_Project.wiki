@@ -33,7 +33,9 @@ The following image shows the lecture details contained in the relationship
 Now let run a query to see what schedule John Murphy has for a Monday.
 
 Query:
+
 ![](https://github.com/G00328071/Graph_Theory_Project/blob/master/projectImages/query_9_1.png)
 
 Result:
+
 ![](https://github.com/G00328071/Graph_Theory_Project/blob/master/projectImages/result_9_1.png)
