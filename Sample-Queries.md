@@ -14,4 +14,7 @@ The students, First & Last names: Peter Griffien , Id=> G0010012, belongs to gro
 
 Now lets see what lecture Gerard Harrison has on a Wednesday?
 
-Query
+Query:
+![](https://github.com/G00328071/Graph_Theory_Project/blob/master/projectImages/Screenshot_10.png)
+
+Result:
