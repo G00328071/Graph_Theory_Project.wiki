@@ -12,7 +12,7 @@ The students, First & Last names: Peter Griffien , Id=> G0010012, belongs to gro
 ![](https://github.com/G00328071/Graph_Theory_Project/blob/master/projectImages/StudentNodes.png)
 
 ## *******************************************************************
-Now lets see what lecture Gerard Harrison has on a Wednesday?
+# Now lets see what lecture Gerard Harrison has on a Wednesday?
 
 Query:
 ![](https://github.com/G00328071/Graph_Theory_Project/blob/master/projectImages/Screenshot_10.png)
@@ -32,7 +32,7 @@ The following image shows the lecture details contained in the relationship
 
 ##  *******************************************************************
 
-Now let run a query to see what schedule John Murphy has for a Monday.
+# Now let run a query to see what schedule John Murphy has for a Monday.
 
 Query:
 
