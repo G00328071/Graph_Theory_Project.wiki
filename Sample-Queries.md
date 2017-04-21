@@ -18,3 +18,4 @@ Query:
 ![](https://github.com/G00328071/Graph_Theory_Project/blob/master/projectImages/Screenshot_10.png)
 
 Result:
+![](https://github.com/G00328071/Graph_Theory_Project/blob/master/projectImages/result_10.png)
