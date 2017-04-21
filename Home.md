@@ -65,10 +65,11 @@ your README, so that you can jog your memory later.
  them. The best way to do this is to draw up an initial straight-forward
  project plan and keep it updated. You can show the examiner that you
  have done this in a number of ways. The easiest is to summarise the
-* project plan in your README. Another way is to use a to-do list like
-* GitHub Issues.
+ project plan in your README. Another way is to use a to-do list like
+ GitHub Issues.
 *  Students have problems with projects from time to time. Some of these
- are unavoidable, such as external factors relating to family issues or illness. In such cases allowances can sometimes be made. Other problems
+ are unavoidable, such as external factors relating to family issues or illness. In such cases allowances can sometimes be 
+ made. Other problems
  are preventable, such as missing the submission deadline because you
  are having internet connectivity issues five minutes before. Students
  should be able to show that up until an issue arose they had completed
