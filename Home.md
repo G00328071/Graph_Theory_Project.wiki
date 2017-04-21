@@ -45,41 +45,41 @@ impression of the project may influence marks in each individual component.
 40% Explanation Extensive comments; excellent README.
 20% Management Incremental work; informative commit messages.
 ### Advice for students
-• Your git log history should be extensive. A reasonable unit of work
+* Your git log history should be extensive. A reasonable unit of work
 for a single commit is a small function, or a handful of comments, or a
 small change that fixes a bug. If you are well organised you will find
 it easier to determine the size of a reasonable commit, and it will show
 in your git history.
-* • Using code from outside sources is sometimes acceptable – so long as
-* the code is licensed to permit this, you clearly reference the source, and
-* the overall project is substantially your own work. Using a source that
-* does not meet these three conditions could jeopardise your mark.
-* • You must be able to explain your project during it, and after it. Bear
-* this in mind when you are writing your README. If you had trouble
-* understanding something in the first place, you will likely have trouble
-* explaining it a couple of weeks later. Write a short explanation of it in
-* your README, so that you can jog your memory later.
+*  Using code from outside sources is sometimes acceptable – so long as
+ the code is licensed to permit this, you clearly reference the source, and
+the overall project is substantially your own work. Using a source that
+ does not meet these three conditions could jeopardise your mark.
+*  You must be able to explain your project during it, and after it. Bear
+ this in mind when you are writing your README. If you had trouble
+ understanding something in the first place, you will likely have trouble
+ explaining it a couple of weeks later. Write a short explanation of it in
+your README, so that you can jog your memory later.
 
-* • Everyone is susceptible to procrastination and disorganisation. You
-* are expected to be aware of this and take reasonable measures to avoid
-* them. The best way to do this is to draw up an initial straight-forward
-* project plan and keep it updated. You can show the examiner that you
-* have done this in a number of ways. The easiest is to summarise the
+*  Everyone is susceptible to procrastination and disorganisation. You
+ are expected to be aware of this and take reasonable measures to avoid
+ them. The best way to do this is to draw up an initial straight-forward
+ project plan and keep it updated. You can show the examiner that you
+ have done this in a number of ways. The easiest is to summarise the
 * project plan in your README. Another way is to use a to-do list like
 * GitHub Issues.
-* • Students have problems with projects from time to time. Some of these
-* are unavoidable, such as external factors relating to family issues or illness. In such cases allowances can sometimes be made. Other problems
-* are preventable, such as missing the submission deadline because you
-* are having internet connectivity issues five minutes before. Students
-* should be able to show that up until an issue arose they had completed
-* a reasonable and proportionate amount of work, and took reasonable
-* steps to avoid the issue.
-* • Go easy on yourself – this is one project in one module. It will not
-* define you or your life. A higher overall course mark should not be
-* determined by a single project, but rather your performance in all your
-* work in all your modules. Here, you are just trying to demonstrate to
-* yourself, to the examiners, and to prospective future employers, that
-* you can take a reasonably straight-forward problem and solve it within
-* a few weeks.
+*  Students have problems with projects from time to time. Some of these
+ are unavoidable, such as external factors relating to family issues or illness. In such cases allowances can sometimes be made. Other problems
+ are preventable, such as missing the submission deadline because you
+ are having internet connectivity issues five minutes before. Students
+ should be able to show that up until an issue arose they had completed
+ a reasonable and proportionate amount of work, and took reasonable
+ steps to avoid the issue.
+*  Go easy on yourself – this is one project in one module. It will not
+ define you or your life. A higher overall course mark should not be
+ determined by a single project, but rather your performance in all your
+ work in all your modules. Here, you are just trying to demonstrate to
+ yourself, to the examiners, and to prospective future employers, that
+ you can take a reasonably straight-forward problem and solve it within
+ a few weeks.
 * References
 
