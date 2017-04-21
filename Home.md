@@ -1,6 +1,6 @@
-Project 2017
-Graph Theory
-Due: 23/04/2017
+### Project 2017
+## Graph Theory
+## Due: 23/04/2017
 The following document contains the instructions for Project 2017 for Graph
 Theory. The project will be worth 50% of your mark for this module. You
 are required to prototype a Neo4j database for use in a timetabling system
