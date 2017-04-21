@@ -27,3 +27,5 @@ Now I had to link the entities through relationships.
 
 ![](https://github.com/G00328071/Graph_Theory_Project/blob/master/projectImages/Diagram4.png)
 * ### (Lecturer) -[lecturers_in]- (Module)
+
+![](https://github.com/G00328071/Graph_Theory_Project/blob/master/projectImages/Diagram5.png)
