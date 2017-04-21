@@ -1,0 +1,1 @@
+In order to transfer the data contained in the timetable to a graph database , I first had to identify the entities within the timetable 
