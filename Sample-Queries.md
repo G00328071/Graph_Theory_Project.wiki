@@ -1,4 +1,4 @@
-## Creating a student Node
+# Creating a student Node
 
 
 Sample cypher Code that creates and returns the student node Peter Griffien
