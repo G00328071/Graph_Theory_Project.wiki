@@ -36,3 +36,4 @@ Query:
 ![](https://github.com/G00328071/Graph_Theory_Project/blob/master/projectImages/query_9_1.png)
 
 Result:
+![](https://github.com/G00328071/Graph_Theory_Project/blob/master/projectImages/result_9_1.png)
