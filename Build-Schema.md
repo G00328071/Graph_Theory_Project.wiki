@@ -6,7 +6,9 @@ In order to transfer the data contained in the timetable to the graph database ,
 * Module{module_id, module_type, module_title}
 * Lecturer{Lecture_name,Staff_id}
 
-Now I had link the entities through relationships.
+
+Now I had to link the entities through relationships.
+
 
 ## Relationships
 * ### (Student) -[belongs_to]- (Group)
